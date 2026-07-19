@@ -29,4 +29,4 @@ compatibility_date = "2026-07-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "acdash"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "bc2321ad-d179-41c9-ba62-f8149b172f16"
