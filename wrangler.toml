@@ -1,0 +1,32 @@
+# Wrangler config for the AntiCheatDashboard Worker.
+#
+# Setup (you said Cloudflare is already set up, so just the commands):
+#
+#   1. Create the D1 database (skip if you already have one):
+#        wrangler d1 create acdash
+#      Copy the "database_id" it prints into the [[d1_databases]] block below.
+#
+#   2. Apply the schema:
+#        wrangler d1 execute acdash --remote --file=./schema.sql
+#
+#   3. Set the API key as a secret (NOT in this file, so it never gets
+#      committed anywhere):
+#        wrangler secret put API_KEY
+#      When prompted, paste: HEYCLOUDFLARECATCHaighysduh2739
+#
+#   4. Deploy:
+#        wrangler deploy
+#
+#   5. Note the Worker URL it prints (something like
+#      https://acdash-worker.<your-subdomain>.workers.dev) - you'll need
+#      it for both the plugin's config.yml and the Pages dashboard's
+#      config below.
+
+name = "acdash-worker"
+main = "worker.js"
+compatibility_date = "2026-07-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "acdash"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
