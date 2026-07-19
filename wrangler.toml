@@ -22,7 +22,7 @@
 #      it for both the plugin's config.yml and the Pages dashboard's
 #      config below.
 
-name = "acdash-worker"
+name = "anticheatdashboard"
 main = "worker.js"
 compatibility_date = "2026-07-01"
 
